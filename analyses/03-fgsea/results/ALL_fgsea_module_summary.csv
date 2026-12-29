@@ -1,0 +1,9 @@
+Dataset,Species,Module,Comparisons,Pathways,Total_tests,Significant_FDR_025,Significant_FDR_005,Significant_Global_FDR_005,Positive_NES_FDR_025,Negative_NES_FDR_025
+GSE85671,Human,Immune,1,23,23,16,10,10,16,0
+GSE85671,Human,Iron,1,4,4,0,0,0,0,0
+GSE85671,Human,Metabolism,1,16,16,14,8,7,3,11
+GSE85671,Human,OXPHOS,1,18,18,11,9,9,0,11
+GSE85671,Human,PANoptosis,1,11,11,0,0,0,0,0
+GSE85671,Human,Protein,1,12,12,7,6,6,0,7
+GSE85671,Human,RAAS,1,10,10,5,3,3,3,2
+GSE85671,Human,Stress_Response,1,30,30,10,6,6,8,2

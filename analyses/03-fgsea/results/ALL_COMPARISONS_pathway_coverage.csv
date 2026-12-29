@@ -1,0 +1,150 @@
+Species,pathway,Pathway_label,Module,GMT_size,GMT_source,Matched_size,Coverage,Status,Comparison
+Human,Senescence,Senescence,Immune,866,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,848,0.9792147806004619,Above_maxSize,GSE85671_AFX_vs_Normal
+Human,Senescence: Induced ,Senescence: Induced,Immune,370,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,361,0.9756756756756757,Tested,GSE85671_AFX_vs_Normal
+Human,Senescence: Inhibited ,Senescence: Inhibited,Immune,496,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,487,0.9818548387096774,Tested,GSE85671_AFX_vs_Normal
+Human,Extracellular Matrix,Extracellular Matrix,Immune,300,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,286,0.9533333333333334,Tested,GSE85671_AFX_vs_Normal
+Human,Innate / Adaptive / mtDNA/dsRNA Immune,Innate / Adaptive / mtDNA/dsRNA Immune,Immune,170,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,149,0.8764705882352941,Tested,GSE85671_AFX_vs_Normal
+Human,Innate Immune,Innate Immune,Immune,86,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,74,0.8604651162790697,Tested,GSE85671_AFX_vs_Normal
+Human,Innate Immune: Canonical,Innate Immune: Canonical,Immune,32,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,28,0.875,Tested,GSE85671_AFX_vs_Normal
+Human,Innate Immune: Non-Canonical,Innate Immune: Non-Canonical,Immune,25,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,24,0.96,Tested,GSE85671_AFX_vs_Normal
+Human,Innate Immune: Inflammation,Innate Immune: Inflammation,Immune,22,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,18,0.8181818181818182,Tested,GSE85671_AFX_vs_Normal
+Human,Innate Immune: Antigen Presentation,Innate Immune: Antigen Presentation,Immune,9,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,5,0.5555555555555556,Tested,GSE85671_AFX_vs_Normal
+Human,Adaptive Immune,Adaptive Immune,Immune,68,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,59,0.8676470588235294,Tested,GSE85671_AFX_vs_Normal
+Human,Adaptive Immune: Antigen Presentation,Adaptive Immune: Antigen Presentation,Immune,14,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,9,0.6428571428571429,Tested,GSE85671_AFX_vs_Normal
+Human,Adaptive Immune: Cytokines,Adaptive Immune: Cytokines,Immune,12,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,11,0.9166666666666666,Tested,GSE85671_AFX_vs_Normal
+Human,Adaptive Immune: Interleukins,Adaptive Immune: Interleukins,Immune,9,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,9,1,Tested,GSE85671_AFX_vs_Normal
+Human,Adaptive Immune: Surface Marker/Receptor Signaling,Adaptive Immune: Surface Marker/Receptor Signaling,Immune,32,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,29,0.90625,Tested,GSE85671_AFX_vs_Normal
+Human,mtDNA/dsRNA Innate Immune,mtDNA/dsRNA Innate Immune,Immune,47,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,44,0.9361702127659575,Tested,GSE85671_AFX_vs_Normal
+Human,mtDNA/dsRNA Innate Immune: mtdsRNA/mtDNA,mtDNA/dsRNA Innate Immune: mtdsRNA/mtDNA,Immune,39,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,36,0.9230769230769231,Tested,GSE85671_AFX_vs_Normal
+Human,mtDNA/dsRNA Innate Immune: mtdsRNA,mtDNA/dsRNA Innate Immune: mtdsRNA,Immune,28,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,25,0.8928571428571429,Tested,GSE85671_AFX_vs_Normal
+Human,mtDNA/dsRNA Innate Immune: mtDNA,mtDNA/dsRNA Innate Immune: mtDNA,Immune,22,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,22,1,Tested,GSE85671_AFX_vs_Normal
+Human,mtDNA/dsRNA Innate Immune: Release mtDNA/dsRNA,mtDNA/dsRNA Innate Immune: Release mtDNA/dsRNA,Immune,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,5,1,Tested,GSE85671_AFX_vs_Normal
+Human,mtDNA/dsRNA Innate Immune: cGAS-STING,mtDNA/dsRNA Innate Immune: cGAS-STING,Immune,2,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,2,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,mtDNA/dsRNA Innate Immune: NFKB-Signaling,mtDNA/dsRNA Innate Immune: NFKB-Signaling,Immune,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,5,1,Tested,GSE85671_AFX_vs_Normal
+Human,mtDNA/dsRNA Innate Immune: ZBP1,mtDNA/dsRNA Innate Immune: ZBP1,Immune,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,5,1,Tested,GSE85671_AFX_vs_Normal
+Human,mtDNA/dsRNA Innate Immune: ZBP1: Activator,mtDNA/dsRNA Innate Immune: ZBP1: Activator,Immune,2,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,2,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,mtDNA/dsRNA Innate Immune: ZBP1: Repressor,mtDNA/dsRNA Innate Immune: ZBP1: Repressor,Immune,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,3,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,mtDNA/dsRNA Innate Immune: Inflammasome,mtDNA/dsRNA Innate Immune: Inflammasome,Immune,8,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,8,1,Tested,GSE85671_AFX_vs_Normal
+Human,mtDNA/dsRNA Innate Immune: Toll Like Receptors,mtDNA/dsRNA Innate Immune: Toll Like Receptors,Immune,4,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,4,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,mtDNA/dsRNA Innate Immune: MAVS singlesome,mtDNA/dsRNA Innate Immune: MAVS singlesome,Immune,14,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,11,0.7857142857142857,Tested,GSE85671_AFX_vs_Normal
+Human,ISR / UPR MT/ER,ISR / UPR MT/ER,Stress_Response,115,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,110,0.9565217391304348,Tested,GSE85671_AFX_vs_Normal
+Human,ISR,ISR,Stress_Response,77,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,73,0.948051948051948,Tested,GSE85671_AFX_vs_Normal
+Human,ISR: Sensor/Initiator,ISR: Sensor/Initiator,Stress_Response,12,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,12,1,Tested,GSE85671_AFX_vs_Normal
+Human,ISR: Regulator,ISR: Regulator,Stress_Response,8,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,6,0.75,Tested,GSE85671_AFX_vs_Normal
+Human,ISR: Regulator: ISR Activator,ISR: Regulator: ISR Activator,Stress_Response,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,3,0.6,Below_minSize,GSE85671_AFX_vs_Normal
+Human,ISR: Regulator: ISR Inhibitor,ISR: Regulator: ISR Inhibitor,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,3,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,ISR: Target-Gene,ISR: Target-Gene,Stress_Response,57,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,55,0.9649122807017544,Tested,GSE85671_AFX_vs_Normal
+Human,ISR: Target-Gene: AA-Uptake/Biosynthesis,ISR: Target-Gene: AA-Uptake/Biosynthesis,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,3,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,ISR: Target-Gene: Autophagy,ISR: Target-Gene: Autophagy,Stress_Response,7,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,7,1,Tested,GSE85671_AFX_vs_Normal
+Human,ISR: Target-Gene: Anti-oxidant,ISR: Target-Gene: Anti-oxidant,Stress_Response,14,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,14,1,Tested,GSE85671_AFX_vs_Normal
+Human,ISR: Target-Gene: Death Factors ,ISR: Target-Gene: Death Factors,Stress_Response,9,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,9,1,Tested,GSE85671_AFX_vs_Normal
+Human,ISR: Target-Gene: Survivial Factors ,ISR: Target-Gene: Survival Factors,Stress_Response,7,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,7,1,Tested,GSE85671_AFX_vs_Normal
+Human,ISR: Target-Gene: Cytokine/Chemokine,ISR: Target-Gene: Cytokine/Chemokine,Stress_Response,17,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,15,0.8823529411764706,Tested,GSE85671_AFX_vs_Normal
+Human,UPR MT/ER,UPR MT/ER,Stress_Response,40,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,39,0.975,Tested,GSE85671_AFX_vs_Normal
+Human,UPR MT/ER: Sensor/Initiator,UPR MT/ER: Sensor/Initiator,Stress_Response,8,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,8,1,Tested,GSE85671_AFX_vs_Normal
+Human,UPR MT/ER: Sensor/Initiator: UPR MT,UPR MT/ER: Sensor/Initiator: UPR MT,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,2,0.6666666666666666,Below_minSize,GSE85671_AFX_vs_Normal
+Human,UPR MT/ER: Sensor/Initiator: UPR ER,UPR MT/ER: Sensor/Initiator: UPR ER,Stress_Response,6,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,6,1,Tested,GSE85671_AFX_vs_Normal
+Human,UPR MT/ER: Target-Gene,UPR MT/ER: Target-Gene,Stress_Response,31,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,30,0.967741935483871,Tested,GSE85671_AFX_vs_Normal
+Human,UPR MT/ER: Target-Gene: UPR MT,UPR MT/ER: Target-Gene: UPR MT,Stress_Response,11,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,11,1,Tested,GSE85671_AFX_vs_Normal
+Human,UPR MT/ER: Target-Gene: UPR ER,UPR MT/ER: Target-Gene: UPR ER,Stress_Response,20,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,19,0.95,Tested,GSE85671_AFX_vs_Normal
+Human,PANoptosis,PANoptosis,PANoptosis,37,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,37,1,Tested,GSE85671_AFX_vs_Normal
+Human,PANoptosis: Necroptosis,PANoptosis: Necroptosis,PANoptosis,12,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,12,1,Tested,GSE85671_AFX_vs_Normal
+Human,PANoptosis: Necroptosis: NLRP3-I,PANoptosis: Necroptosis: NLRP3-I,PANoptosis,7,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,7,1,Tested,GSE85671_AFX_vs_Normal
+Human,PANoptosis: Necroptosis: Inflammasome,PANoptosis: Necroptosis: Inflammasome,PANoptosis,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,5,1,Tested,GSE85671_AFX_vs_Normal
+Human,PANoptosis: Apoptosis,PANoptosis: Apoptosis,PANoptosis,18,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,18,1,Tested,GSE85671_AFX_vs_Normal
+Human,PANoptosis: Apoptosis: Extrinsic,PANoptosis: Apoptosis: Extrinsic,PANoptosis,11,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,11,1,Tested,GSE85671_AFX_vs_Normal
+Human,PANoptosis: Apoptosis: Intrinsic,PANoptosis: Apoptosis: Intrinsic,PANoptosis,7,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,7,1,Tested,GSE85671_AFX_vs_Normal
+Human,PANoptosis: Apoptosis: Intrinsic/Extrinsic,PANoptosis: Apoptosis: Intrinsic/Extrinsic,PANoptosis,2,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,2,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,PANoptosis: Pyroptosis,PANoptosis: Pyroptosis,PANoptosis,7,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,7,1,Tested,GSE85671_AFX_vs_Normal
+Human,PANoptosis: Pyroptosis: Intrinsic,PANoptosis: Pyroptosis: Intrinsic,PANoptosis,4,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,4,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,PANoptosis: Apoptosis/Pyroptosis: Extrinsic,PANoptosis: Apoptosis/Pyroptosis: Extrinsic,PANoptosis,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,3,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,PANoptosis: PANoptosis Regulators,PANoptosis: PANoptosis Regulators,PANoptosis,10,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,10,1,Tested,GSE85671_AFX_vs_Normal
+Human,PANoptosis: PANoptosis Regulators: Death Factors,PANoptosis: PANoptosis Regulators: Death Factors,PANoptosis,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,5,1,Tested,GSE85671_AFX_vs_Normal
+Human,PANoptosis: PANoptosis Regulators: Survivial,PANoptosis: PANoptosis Regulators: Survival,PANoptosis,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,5,1,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS,OXPHOS,OXPHOS,378,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,318,0.8412698412698413,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS:OXPHOS+TCA,OXPHOS:OXPHOS+TCA,OXPHOS,398,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,335,0.8417085427135679,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: Complex I-IV,OXPHOS: Complex I-IV,OXPHOS,176,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,147,0.8352272727272727,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: Complex I,OXPHOS: Complex I,OXPHOS,63,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,61,0.9682539682539683,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: Complex II,OXPHOS: Complex II,OXPHOS,10,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,8,0.8,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: Complex III,OXPHOS: Complex III,OXPHOS,17,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,16,0.9411764705882353,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: Complex IV,OXPHOS: Complex IV,OXPHOS,40,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,39,0.975,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: Complex V,OXPHOS: Complex V,OXPHOS,47,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,24,0.5106382978723404,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: mtDNA Complexes,OXPHOS: mtDNA Complexes,OXPHOS,12,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,12,1,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: MT-DNA tRNA,OXPHOS: MT-DNA tRNA,OXPHOS,16,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,0,0,Below_minSize,GSE85671_AFX_vs_Normal
+Human,OXPHOS: MT-Ribosome,OXPHOS: MT-Ribosome,OXPHOS,102,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,102,1,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: MT-Ribosome Subunits,OXPHOS: MT-Ribosome Subunits,OXPHOS,78,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,78,1,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: MT-Ribosome Subunits: Small,OXPHOS: MT-Ribosome Subunits: Small,OXPHOS,29,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,29,1,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: MT-Ribosome Subunits: Large,OXPHOS: MT-Ribosome Subunits: Large,OXPHOS,49,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,49,1,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: MT-Ribosome: Biogenesis/Assembly,OXPHOS: MT-Ribosome: Biogenesis/Assembly,OXPHOS,24,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,24,1,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: MT-Biogenesis ,OXPHOS: MT-Biogenesis,OXPHOS,39,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,31,0.7948717948717948,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: MT-Biogenesis: mtDNA replication,OXPHOS: MT-Biogenesis: mtDNA replication,OXPHOS,7,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,6,0.8571428571428571,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: MT-Biogenesis: mtDNA transcription,OXPHOS: MT-Biogenesis: mtDNA transcription,OXPHOS,15,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,11,0.7333333333333333,Tested,GSE85671_AFX_vs_Normal
+Human,OXPHOS: MT-Biogenesis: nDNA transcription,OXPHOS: MT-Biogenesis: nDNA transcription,OXPHOS,35,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,28,0.8,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism,Metabolism,Metabolism,168,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,137,0.8154761904761905,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: Non-oxidative Metabolosm,Metabolism: Non-oxidative Metabolosm,Metabolism,168,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,137,0.8154761904761905,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: Oxidative Metabolosm,Metabolism: Oxidative Metabolosm,Metabolism,188,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,156,0.8297872340425532,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: Glycolysis,Metabolism: Glycolysis,Metabolism,25,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,17,0.68,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: TCA Cycle,Metabolism: TCA Cycle,Metabolism,24,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,21,0.875,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: Fatty Acid Synthesis,Metabolism: Fatty Acid Synthesis,Metabolism,8,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,6,0.75,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: Fatty Acid Oxidation,Metabolism: Fatty Acid Oxidation,Metabolism,16,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,14,0.875,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: Coq Synthesis,Metabolism: CoQ Synthesis,Metabolism,15,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,13,0.8666666666666667,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: ATP/NAD+ Carriers,Metabolism: ATP/NAD+ Carriers,Metabolism,10,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,8,0.8,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: Additional Carriers,Metabolism: Additional Carriers,Metabolism,14,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,9,0.6428571428571429,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: Urea Cycle,Metabolism: Urea Cycle,Metabolism,6,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,4,0.6666666666666666,Below_minSize,GSE85671_AFX_vs_Normal
+Human,Metabolism: Gluconeogenesis,Metabolism: Gluconeogenesis,Metabolism,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,4,0.8,Below_minSize,GSE85671_AFX_vs_Normal
+Human,Metabolism: NADPH Synthesis-pentose Phosphate Cycle,Metabolism: NADPH Synthesis-pentose Phosphate Cycle,Metabolism,8,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,7,0.875,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: Nucleotide Synthesis,Metabolism: Nucleotide Synthesis,Metabolism,25,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,22,0.88,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: Nucleotide Synthesis: Mitochondrial,Metabolism: Nucleotide Synthesis: Mitochondrial,Metabolism,8,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,6,0.75,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: Nucleotide Synthesis: Nuclear,Metabolism: Nucleotide Synthesis: Nuclear,Metabolism,17,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,16,0.9411764705882353,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: Folate Single Carbon Metabolism,Metabolism: Folate Single Carbon Metabolism,Metabolism,13,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,12,0.9230769230769231,Tested,GSE85671_AFX_vs_Normal
+Human,Metabolism: Peroxisome,Metabolism: Peroxisome,Metabolism,24,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,22,0.9166666666666666,Tested,GSE85671_AFX_vs_Normal
+Human,Antioxidant Defenses,Antioxidant Defenses,Stress_Response,76,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,65,0.8552631578947368,Tested,GSE85671_AFX_vs_Normal
+Human,Antioxidant Defenses: Glutathione Metabolism,Antioxidant Defenses: Glutathione Metabolism,Stress_Response,32,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,26,0.8125,Tested,GSE85671_AFX_vs_Normal
+Human,Antioxidant Defenses: Transcription Factors,Antioxidant Defenses: Transcription Factors,Stress_Response,10,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,10,1,Tested,GSE85671_AFX_vs_Normal
+Human,Cytosolic Protein Import,Cytosolic Protein Import,Protein,35,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,29,0.8285714285714286,Tested,GSE85671_AFX_vs_Normal
+Human,Cytosolic Protein Import: Tomm,Cytosolic Protein Import: Tomm,Protein,11,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,9,0.8181818181818182,Tested,GSE85671_AFX_vs_Normal
+Human,Cytosolic Protein Import: Timm,Cytosolic Protein Import: Timm,Protein,15,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,13,0.8666666666666667,Tested,GSE85671_AFX_vs_Normal
+Human,Cytosolic Protein Import: Pre-sequence Cleavage,Cytosolic Protein Import: Pre-sequence Cleavage,Protein,8,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,7,0.875,Tested,GSE85671_AFX_vs_Normal
+Human,Cytosolic Protein Import: Thioprotein Import,Cytosolic Protein Import: Thioprotein Import,Protein,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,2,0.6666666666666666,Below_minSize,GSE85671_AFX_vs_Normal
+Human,Global Translation,Global Translation,Protein,179,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,173,0.9664804469273743,Tested,GSE85671_AFX_vs_Normal
+Human,Cyto-Ribosome: ,Cyto-Ribosome,Protein,106,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,100,0.9433962264150944,Tested,GSE85671_AFX_vs_Normal
+Human,Cyto-Ribosome: Subunits,Cyto-Ribosome: Subunits,Protein,77,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,76,0.987012987012987,Tested,GSE85671_AFX_vs_Normal
+Human,Cyto-Ribosome: Subunits: 40S,Cyto-Ribosome: Subunits: 40S,Protein,31,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,30,0.967741935483871,Tested,GSE85671_AFX_vs_Normal
+Human,Cyto-Ribosome: Subunits: 60S,Cyto-Ribosome: Subunits: 60S,Protein,46,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,46,1,Tested,GSE85671_AFX_vs_Normal
+Human,Cyto-Ribosome: Biogenesis,Cyto-Ribosome: Biogenesis,Protein,33,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,28,0.8484848484848485,Tested,GSE85671_AFX_vs_Normal
+Human,Cyto-Ribosome: Biogenesis: 40S,Cyto-Ribosome: Biogenesis: 40S,Protein,35,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,27,0.7714285714285715,Tested,GSE85671_AFX_vs_Normal
+Human,Cyto-Ribosome: Biogenesis: 60S,Cyto-Ribosome: Biogenesis: 60S,Protein,27,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,22,0.8148148148148148,Tested,GSE85671_AFX_vs_Normal
+Human,HIF/mTOR/Glycolysis,HIF/mTOR/Glycolysis,Stress_Response,160,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,126,0.7875,Tested,GSE85671_AFX_vs_Normal
+Human,HIF,HIF,Stress_Response,103,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,80,0.7766990291262136,Tested,GSE85671_AFX_vs_Normal
+Human,HIF: HIF/glycolysis,HIF: HIF/glycolysis,Stress_Response,104,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,80,0.7692307692307693,Tested,GSE85671_AFX_vs_Normal
+Human,HIF: HIF Family,HIF: HIF Family,Stress_Response,4,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,4,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,HIF: HIF Regulators,HIF: HIF Regulators,Stress_Response,9,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,5,0.5555555555555556,Tested,GSE85671_AFX_vs_Normal
+Human,HIF: HIF1a Regulation Of  Mitochondrial,HIF: HIF1a Regulation of Mitochondrial,Stress_Response,6,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,4,0.6666666666666666,Below_minSize,GSE85671_AFX_vs_Normal
+Human,HIF: Selected HIF Target,HIF: Selected HIF Target,Stress_Response,86,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,68,0.7906976744186046,Tested,GSE85671_AFX_vs_Normal
+Human,mTOR,mTOR,Stress_Response,34,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,31,0.9117647058823529,Tested,GSE85671_AFX_vs_Normal
+Human,mTOR: mTOR Structural,mTOR: mTOR Structural,Stress_Response,23,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,20,0.8695652173913043,Tested,GSE85671_AFX_vs_Normal
+Human,mTOR: mTOR Structural: mTORC1,mTOR: mTOR Structural: mTORC1,Stress_Response,19,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,16,0.8421052631578947,Tested,GSE85671_AFX_vs_Normal
+Human,mTOR: mTOR Structural: mTORC2,mTOR: mTOR Structural: mTORC2,Stress_Response,4,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,4,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,mTOR: mTOR Activator,mTOR: mTOR Activator,Stress_Response,11,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,11,1,Tested,GSE85671_AFX_vs_Normal
+Human,mTOR: mTOR Activator: Ampk,mTOR: mTOR Activator: Ampk,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,3,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,mTOR: mTOR Activator: Gsk3b,mTOR: mTOR Activator: Gsk3b,Stress_Response,4,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,4,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,mTOR: mTOR Activator: Redd1,mTOR: mTOR Activator: Redd1,Stress_Response,1,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,1,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,mTOR: mTOR Activator: Akt,mTOR: mTOR Activator: Akt,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,3,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,Mitophagy,Mitophagy,Stress_Response,37,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,26,0.7027027027027027,Tested,GSE85671_AFX_vs_Normal
+Human,Mitophagy: Mitochondrial Contact Sites,Mitophagy: Mitochondrial Contact Sites,Stress_Response,11,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,8,0.7272727272727273,Tested,GSE85671_AFX_vs_Normal
+Human,Mitophagy: Mitochondrial Fusion-fission,Mitophagy: Mitochondrial Fusion-fission,Stress_Response,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,4,0.8,Below_minSize,GSE85671_AFX_vs_Normal
+Human,RAAS,RAAS,RAAS,80,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,71,0.8875,Tested,GSE85671_AFX_vs_Normal
+Human,RAAS: Agt Regulator Axis,RAAS: Agt Regulator Axis,RAAS,17,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,14,0.8235294117647058,Tested,GSE85671_AFX_vs_Normal
+Human,RAAS: Agt Regulator Axis: Agt Regulator Axis,RAAS: Agt Regulator Axis: Agt Regulator Axis,RAAS,12,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,9,0.75,Tested,GSE85671_AFX_vs_Normal
+Human,RAAS: Agt Regulator Axis: NADPH Oxidase,RAAS: Agt Regulator Axis: NADPH Oxidase,RAAS,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,5,1,Tested,GSE85671_AFX_vs_Normal
+Human,RAAS: Tissue Damage ,RAAS: Tissue Damage,RAAS,35,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,32,0.9142857142857143,Tested,GSE85671_AFX_vs_Normal
+Human,RAAS: Tissue Damage: Panapoptosis ,RAAS: Tissue Damage: PANoptosis,RAAS,35,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,32,0.9142857142857143,Tested,GSE85671_AFX_vs_Normal
+Human,RAAS: Tissue Damage: Complement Activation / Fibrin Deposition ,RAAS: Tissue Damage: Complement Activation / Fibrin Deposition,RAAS,17,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,14,0.8235294117647058,Tested,GSE85671_AFX_vs_Normal
+Human,RAAS: Tissue Damage: Syndecans ,RAAS: Tissue Damage: Syndecans,RAAS,4,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,4,1,Below_minSize,GSE85671_AFX_vs_Normal
+Human,RAAS: Vascular Inflammation ,RAAS: Vascular Inflammation,RAAS,28,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,25,0.8928571428571429,Tested,GSE85671_AFX_vs_Normal
+Human,RAAS: Vascular Inflammation: Hyaluronan Accumulation,RAAS: Vascular Inflammation: Hyaluronan Accumulation,RAAS,6,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,6,1,Tested,GSE85671_AFX_vs_Normal
+Human,RAAS: Vascular Inflammation: Bradykinin Production  ,RAAS: Vascular Inflammation: Bradykinin Production,RAAS,22,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt,19,0.8636363636363636,Tested,GSE85671_AFX_vs_Normal
+Human,Signaling pathways: Iron/Heme related Pathways: Ferroptosis,Ferroptosis,Iron,9,PD2_Hm.gmt,9,1,Tested,GSE85671_AFX_vs_Normal
+Human,Signaling pathways: Iron/Heme related Pathways: Heme Metabolic process,Heme Metabolic process,Iron,32,PD2_Hm.gmt,32,1,Tested,GSE85671_AFX_vs_Normal
+Human,Signaling pathways: Iron/Heme related Pathways: Intracellular Iron Homeostasis,Intracellular Iron Homeostasis,Iron,72,PD2_Hm.gmt,67,0.9305555555555556,Tested,GSE85671_AFX_vs_Normal
+Human,Signaling pathways: Iron/Heme related Pathways: Transferrin Receptor Complex ,Transferrin Receptor Complex,Iron,7,PD2_Hm.gmt,6,0.8571428571428571,Tested,GSE85671_AFX_vs_Normal
