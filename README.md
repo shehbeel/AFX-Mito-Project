@@ -33,7 +33,7 @@ AFX-Mito-Project/
 │   │       └── 01-merging-salmon-data.R
 │   ├── 02-de-analysis/
 │   │   └── code/
-│   │       └── 02-DE-Analysis-GSE85671.R
+│   │       └── 01-DE-Analysis-GSE85671.R
 │   ├── 03-fgsea/
 │   │   └── code/
 │   │       ├── 01-fgsea-All-Pathways.R
@@ -62,7 +62,9 @@ AFX-Mito-Project/
 │   ├── data.R
 │   ├── figures.R
 │   ├── graphics.R
-│   └── tf-helpers.R
+│   ├── tf-helpers.R
+│   ├── xCell_function.R
+│   └── xCell.data.rda
 ├── run_all.R
 └── README.md
 ```
