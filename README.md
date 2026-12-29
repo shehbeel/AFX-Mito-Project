@@ -27,9 +27,9 @@ Organize the scripts in the following layout. Each analysis directory contains i
 ```text
 AFX-Mito-Project/
 ├── analyses/
-│   ├── data-preprocessing/
+│   ├── 01-data-preprocessing/
 │   │   └── code/
-│   │       ├── RNASeqpipeline3.sh
+│   │       ├── RNASeqpipeline.sh
 │   │       └── 01-merging-salmon-data.R
 │   ├── 02-de-analysis/
 │   │   └── code/
