@@ -1,0 +1,2 @@
+Reference,DOI,URL,MD5,Original_rows,Excluded_invalid_rows,Conflicting_pairs,Clean_edges,Regulators,Targets,Min_targets
+CollecTRI v2.0,10.5281/zenodo.8192729,https://zenodo.org/records/8192729/files/CollecTRI_regulons.csv?download=1,cee4a3943c059e6dd8796ced6dec44f6,43175,0,0,43175,1186,6693,10
